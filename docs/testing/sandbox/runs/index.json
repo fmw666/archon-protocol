@@ -1,6 +1,6 @@
 {
   "schema": "archon.sandbox-runs-index/v1",
-  "generated_at": "2026-12-12T17:55:33.394Z",
+  "generated_at": "2026-12-13T17:17:42.038Z",
   "latest": {
     "boot-claude-python": {
       "started_at": "2026-05-07T06:15:48.016Z",
@@ -57,121 +57,121 @@
       "record_path": "runs/install-codex-go/2026-05-07T06-15-48-470Z.json"
     },
     "install-cursor-node": {
-      "started_at": "2026-12-12T17:55:29.382Z",
+      "started_at": "2026-12-13T17:17:37.855Z",
       "manifest_version": "v0.2.0",
       "result": "failing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 314,
-      "record_path": "runs/install-cursor-node/2026-12-12T17-55-29-382Z.json"
+      "duration_ms": 333,
+      "record_path": "runs/install-cursor-node/2026-12-13T17-17-37-855Z.json"
     },
     "install-empty-dir": {
-      "started_at": "2026-12-12T17:55:29.698Z",
+      "started_at": "2026-12-13T17:17:38.189Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
       "duration_ms": 273,
-      "record_path": "runs/install-empty-dir/2026-12-12T17-55-29-698Z.json"
+      "record_path": "runs/install-empty-dir/2026-12-13T17-17-38-189Z.json"
     },
     "install-existing-project": {
-      "started_at": "2026-12-12T17:55:29.972Z",
+      "started_at": "2026-12-13T17:17:38.462Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
       "duration_ms": 293,
-      "record_path": "runs/install-existing-project/2026-12-12T17-55-29-972Z.json"
+      "record_path": "runs/install-existing-project/2026-12-13T17-17-38-462Z.json"
     },
     "install-force-reinstall": {
-      "started_at": "2026-12-12T17:55:30.266Z",
+      "started_at": "2026-12-13T17:17:38.755Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 473,
-      "record_path": "runs/install-force-reinstall/2026-12-12T17-55-30-266Z.json"
+      "duration_ms": 637,
+      "record_path": "runs/install-force-reinstall/2026-12-13T17-17-38-755Z.json"
     },
     "install-half-archon-dir": {
-      "started_at": "2026-12-12T17:55:30.739Z",
+      "started_at": "2026-12-13T17:17:39.392Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 272,
-      "record_path": "runs/install-half-archon-dir/2026-12-12T17-55-30-739Z.json"
+      "duration_ms": 274,
+      "record_path": "runs/install-half-archon-dir/2026-12-13T17-17-39-392Z.json"
     },
     "install-rejects-reinstall": {
-      "started_at": "2026-12-12T17:55:31.011Z",
+      "started_at": "2026-12-13T17:17:39.667Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 300,
-      "record_path": "runs/install-rejects-reinstall/2026-12-12T17-55-31-011Z.json"
+      "duration_ms": 304,
+      "record_path": "runs/install-rejects-reinstall/2026-12-13T17-17-39-667Z.json"
     },
     "install-without-cli": {
-      "started_at": "2026-12-12T17:55:31.311Z",
+      "started_at": "2026-12-13T17:17:39.971Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 234,
-      "record_path": "runs/install-without-cli/2026-12-12T17-55-31-311Z.json"
+      "duration_ms": 239,
+      "record_path": "runs/install-without-cli/2026-12-13T17-17-39-971Z.json"
     },
     "sync-clean": {
-      "started_at": "2026-12-12T17:55:31.545Z",
+      "started_at": "2026-12-13T17:17:40.211Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 296,
-      "record_path": "runs/sync-clean/2026-12-12T17-55-31-545Z.json"
+      "duration_ms": 304,
+      "record_path": "runs/sync-clean/2026-12-13T17-17-40-211Z.json"
     },
     "sync-modified": {
-      "started_at": "2026-12-12T17:55:31.841Z",
+      "started_at": "2026-12-13T17:17:40.516Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 305,
-      "record_path": "runs/sync-modified/2026-12-12T17-55-31-841Z.json"
+      "duration_ms": 303,
+      "record_path": "runs/sync-modified/2026-12-13T17-17-40-516Z.json"
     },
     "uninstall-archive": {
-      "started_at": "2026-12-12T17:55:32.147Z",
+      "started_at": "2026-12-13T17:17:40.819Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 346,
-      "record_path": "runs/uninstall-archive/2026-12-12T17-55-32-147Z.json"
+      "duration_ms": 313,
+      "record_path": "runs/uninstall-archive/2026-12-13T17-17-40-819Z.json"
     },
     "uninstall-preserve": {
-      "started_at": "2026-12-12T17:55:32.494Z",
+      "started_at": "2026-12-13T17:17:41.133Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 309,
-      "record_path": "runs/uninstall-preserve/2026-12-12T17-55-32-494Z.json"
+      "duration_ms": 302,
+      "record_path": "runs/uninstall-preserve/2026-12-13T17-17-41-133Z.json"
     },
     "update-cli-without-cli": {
-      "started_at": "2026-12-12T17:55:32.803Z",
+      "started_at": "2026-12-13T17:17:41.435Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 294,
-      "record_path": "runs/update-cli-without-cli/2026-12-12T17-55-32-803Z.json"
+      "duration_ms": 303,
+      "record_path": "runs/update-cli-without-cli/2026-12-13T17-17-41-435Z.json"
     },
     "update-cursor-node": {
-      "started_at": "2026-12-12T17:55:33.098Z",
+      "started_at": "2026-12-13T17:17:41.739Z",
       "manifest_version": "v0.2.0",
       "result": "passing",
       "runner_kind": "cli",
       "runner_provider": null,
-      "duration_ms": 296,
-      "record_path": "runs/update-cursor-node/2026-12-12T17-55-33-098Z.json"
+      "duration_ms": 299,
+      "record_path": "runs/update-cursor-node/2026-12-13T17-17-41-739Z.json"
     }
   }
 }
